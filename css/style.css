@@ -1,0 +1,399 @@
+body{
+font-family: JetBrains Mono;
+width: 1920px;
+height: 3673px;
+}
+
+.header{ 
+    width: 100%;
+    height: 116px;  
+    display: flex;
+    flex-flow:row nowrap;
+    justify-content: space-around;
+    align-items: center;
+    gap:0 450px;
+    background-color: #CF92A4;
+}
+
+.header a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.mainnav li{
+display: inline-block;
+}
+
+.meta{   
+    padding-left: 92px;
+    font-size:24px;
+}
+
+/*=============================обо мне секция==========================*/
+
+.foto{
+    width:634px;
+    height:476px;
+}
+.obomne{
+    display: flex;
+    flex-flow: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    gap:0 0px;
+    background: url(../img/блакала\ 1.png) no-repeat center 100%;
+    width: 1920px;
+    height: 600px;
+}
+
+.zagolovok{
+    font-size: 70px;
+}
+
+.podzagolovok{
+    font-size: 40px;
+    text-align: center;
+}
+
+/*=======================МОИ РАБОТЫ=================*/
+
+
+.mywork{
+    background-color:#EFE7DA ;
+    width: 1920px;
+    height: 837px;
+    display: flex;
+    flex-direction: column;
+}
+
+.moi{
+    margin-top: 46px;
+    font-size: 96px;
+    text-align: center;
+    color: #C42F7C;
+}
+.cards{
+    margin-top: 109px;
+    margin-bottom:29px ;
+    display: flex;
+    justify-content: space-around;
+}
+
+.card1{
+    background-color: #f9068344;
+    border-radius: 20px;
+    padding: 34px 12px 34px 12px;
+}
+
+.card1 img{
+    width:377px;
+    height:320px;
+}
+
+.card2 img{
+      width:377px;
+      height:320px;
+}
+
+.card3 img{
+     width:377px;
+     height:320px;
+}
+
+.card2{
+     background-color: #f9068344;
+    border-radius: 20px;
+    padding: 34px 12px 34px 12px;
+}
+.card3{
+     background-color: #f9068344;
+    border-radius: 20px;
+    padding: 34px 12px 34px 12px;
+}
+
+.card1 p{
+    font-weight:100;
+    font-size: 16px;
+    display: block;
+    background-color: #C42F7C;
+    border-radius: 15px;
+    width: 205px;
+    height: 61px;
+    border: 0;
+    text-align: center;
+    margin-left: 86px;
+    margin-top: 26px;
+    padding-top:20px ;
+
+}
+
+.card1 a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+}
+
+.card2 p{
+    font-weight:100;
+    font-size: 16px;
+    display: block;
+    background-color: #C42F7C;
+    border-radius: 15px;
+    width: 205px;
+    height: 61px;
+    border: 0;
+    text-align: center;
+    margin-left: 86px;
+    margin-top: 26px;
+ padding-top:20px ;
+}
+
+.card2 a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+}
+
+.card3 p{
+    font-weight:100;
+    font-size: 16px;
+    display: block;
+    background-color: #C42F7C;
+    border-radius: 15px;
+    width: 205px;
+    height: 61px;
+    border: 0;
+    text-align: center;
+    margin-left: 86px;
+    margin-top: 26px;
+ padding-top:20px ;
+}
+
+.card3 a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+}
+
+/*===================УСЛУГИ=====================*/
+.uslugi{
+    background-color: #FAD6D8; 
+     height: 1050px;
+}
+
+.textuslug{
+    text-align: center;
+    font-size: 96px;
+    color: #C42F7C;
+    padding: 50px;
+}
+
+.photo{
+    display: flex;
+    justify-content: space-around;
+}
+
+.opisanie{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+/*====================КОНТАКТЫ=========================*/
+
+.kontakti{
+    background-color: #e0b8b84d ;
+    height: 954px;
+}
+
+.textkontakti{
+    padding: 50px;
+    color: #C42F7C;
+    font-size: 96px;
+    text-align: center;
+}
+
+.svaga{
+display: flex;
+justify-content: space-around;
+}
+
+
+/*форма*/
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+
+.storchka{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 16px;
+    margin-bottom: 0px;
+}
+
+
+form {
+  text-align: center;
+  background-color:#F8ADCD;
+  border: 1px solid #F8ADCD;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 600px;
+  height: 602px;
+}
+
+input {
+    border-radius: 15px;
+    background-color: white;
+    border: 1px solid white;
+    width: 436px;
+    height: 89px;
+    margin: 10px;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 46px;
+    margin-bottom: 0px;
+    padding: 0px;
+}
+
+.pervi{
+    margin-top: 32px;
+    padding: 0px;
+}
+
+
+.btn{
+    background-color: #C42F7C;
+    border: 1px solid #C42F7C;
+    color: #fff;
+    width: 306px;
+    height: 70px;
+    font-size: 32px;
+    margin-top: 40px;
+    margin-bottom: 35px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: #C42F7C;
+}
+
+.btn:active{
+    transform: translateY(4px);
+    background-color: #c42f7c32;
+}
+
+/*мои контакты*/
+
+.cvaz{
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.telephon{
+    display: flex;
+}
+
+.telephon p{
+    margin-top: 87px;
+    margin-bottom: 0px;
+    font-size: 24px;
+}
+
+.telephon img{
+    margin-top: 83px;
+    width: 35px;
+    height: 35px;
+    margin-right: 20px;
+}
+
+.email{
+   display: flex;
+}
+
+.email p{
+    font-size: 24px;
+    margin-top: 52px;
+    margin-bottom: 0px;
+}
+
+.email img{
+    width: 35px;
+    height: 40px;
+    margin-right: 20px;
+    margin-top: 45px;
+    margin-bottom: 0px;
+}
+
+.Telegram{
+    display: flex;
+}
+
+.Telegram p{
+    font-size: 24px;
+    margin: 49px 0 0;
+}
+
+.Telegram img{
+width: 35px;
+height: 35px;
+margin: 45px 20px 0px 0px;
+}
+
+.vkontakte{
+    display: flex;
+}
+
+.vkontakte p{
+    font-size: 24px;
+    margin: 49px 0 0;
+}
+
+.vkontakte img{
+    width: 35px;
+    height: 35px;
+    margin: 45px 20px 0px 0px;
+}
+
+/*======================ПОДВАЛ=================*/
+
+.footer{
+    width: 100%;
+    height: 116px;  
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap:0 450px;
+    background-color: #CF92A4;
+}
+
+.citi{
+    color: #fff;
+    font-size: 22px;
+}
+
+.nomerok{
+    display: flex;
+}
+
+.nomerok img{
+    margin-right: 20px;
+     width: 35px;
+    height: 35px;
+    margin-top: 25px;
+}
+
+.nomerok p{
+    margin-top: 25px;
+     color: #fff;
+    font-size: 24px;
+}
